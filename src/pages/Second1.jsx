@@ -15,13 +15,12 @@ const Second1 = ({ weather }) => {
     const hour = Number(weather.current.time.slice(11, 13));
 
     let timeIcon;
-
     if (hour >= 5 && hour < 11) {
-        timeIcon = "/sunsine.png";
+        timeIcon = `${import.meta.env.BASE_URL}sunsine.png`;
     } else if (hour >= 11 && hour < 17) {
-        timeIcon = "/Glossy Golden Sun Icon.png";
+        timeIcon = `${import.meta.env.BASE_URL}Glossy Golden Sun Icon.png`;
     } else {
-        timeIcon = "/Glowing Blue Full Moon Cutout.png";
+        timeIcon = `${import.meta.env.BASE_URL}Glowing Blue Full Moon Cutout.png`;
     }
 
     return (
