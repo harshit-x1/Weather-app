@@ -4,7 +4,7 @@ import MainRoutes from './routes/MainRoutes'
 import './index.css'
 
 createRoot(document.getElementById('root')).render(
-    <BrowserRouter>
-        <MainRoutes />
-    </BrowserRouter>
+    <BrowserRouter basename="/Weather-app">
+  <App />
+</BrowserRouter>
 )
