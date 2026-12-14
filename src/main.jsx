@@ -5,6 +5,6 @@ import './index.css'
 
 createRoot(document.getElementById('root')).render(
     <BrowserRouter basename="/Weather-app">
-  <App />
+  <MainRoutes />
 </BrowserRouter>
 )
