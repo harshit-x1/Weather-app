@@ -29,7 +29,14 @@ const Second1 = ({ weather }) => {
             <div className="flex flex-col justify-between h-full flex-1 min-w-0">
 
                 <h1 className="text-2xl sm:text-3xl font-bold">
+                    {location?.name ? 
+                    <>
                     {location?.name}
+                    </>:
+                    <>
+                    Kolkata
+                    </>
+                }
 
                     <small className="block text-xs sm:text-[13px] font-normal mt-1">
                         Chance of rain: {probability?.[0]}%
